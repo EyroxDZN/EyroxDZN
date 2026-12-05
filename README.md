@@ -31,15 +31,18 @@ Je suis **EyroxDZN**, développeur et créateur de **ByteFit**, un outil de comp
 
 <div align="center">
 
-<a href="https://github.com/EyroxDZN/ByteFit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=EyroxDZN&repo=ByteFit&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1" alt="Carte du dépôt ByteFit"/>
-</a>
+[![Voir le dépôt](https://img.shields.io/badge/Voir%20le%20d%C3%A9p%C3%B4t-ByteFit-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EyroxDZN/ByteFit)
+
+![Stars](https://img.shields.io/github/stars/EyroxDZN/ByteFit?style=flat-square&logo=github&color=0F172A&labelColor=1E293B)
+![Forks](https://img.shields.io/github/forks/EyroxDZN/ByteFit?style=flat-square&logo=github&color=0F172A&labelColor=1E293B)
+![Dernier commit](https://img.shields.io/github/last-commit/EyroxDZN/ByteFit?style=flat-square&color=0F172A&labelColor=1E293B)
+![Langage](https://img.shields.io/github/languages/top/EyroxDZN/ByteFit?style=flat-square&color=0F172A&labelColor=1E293B)
 
 </div>
 
 <br/>
 
-| | |
+| Point clé | Détail |
 |:--|:--|
 | **⚡ ByteFit** | Compresseur de fichiers **100 % local** avec **taille cible exacte en Mo** |
 | **🎯 Taille cible** | Visez précisément **8 Mo**, **25 Mo**, **100 Mo**… selon la limite à respecter |
@@ -82,11 +85,6 @@ Je suis **EyroxDZN**, développeur et créateur de **ByteFit**, un outil de comp
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=EyroxDZN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1&rank_icon=github" alt="Stats GitHub"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EyroxDZN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1" alt="Langages principaux"/>
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=EyroxDZN&theme=tokyonight&hide_border=true&background=0F172A&ring=06B6D4&fire=38BDF8&currStreakLabel=38BDF8" alt="Streak GitHub"/>
 
 </div>
@@ -98,7 +96,7 @@ Je suis **EyroxDZN**, développeur et créateur de **ByteFit**, un outil de comp
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EyroxDZN&bg_color=0F172A&color=38BDF8&line=2563EB&point=FFFFFF&area=true&area_color=2563EB&hide_border=true" alt="Graphique d'activité" width="95%"/>
+<img src="https://ghchart.rshah.org/2563EB/EyroxDZN" alt="Contributions GitHub" width="95%"/>
 
 </div>
 
