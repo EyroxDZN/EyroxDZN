@@ -1,5 +1,6 @@
 <div align="center">
 
+<!-- Bannière dynamique avec effet machine à écrire -->
 <a href="https://github.com/EyroxDZN">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=58A6FF¢er=true&vCenter=true&multiline=true&repeat=false&width=700&height=90&lines=Salut%2C+moi+c'est+EyroxDZN+%F0%9F%91%8B;Cr%C3%A9ateur+de+ByteFit+%E2%80%94+Outils+locaux+%26+performants" alt="Bannière de profil" />
 </a>
@@ -9,12 +10,16 @@
   Je conçois des logiciels utiles, rapides et sans dépendance inutile au cloud.
 </p>
 
+<!-- Liens rapides minimalistes -->
 <p>
   <a href="https://github.com/EyroxDZN/ByteFit">
     <img src="https://img.shields.io/badge/Projet_Phare-ByteFit-2ea043?style=for-the-badge&logo=github" alt="ByteFit" />
   </a>
-  <a href="https://github.com/EyroxDZN?tab=repositories">
-    <img src="https://img.shields.io/badge/Mes_Dépôts-GitHub-58a6ff?style=for-the-badge&logo=git&logoColor=white" alt="Dépôts GitHub" />
+  <a href="mailto:ton.email@exemple.com">
+    <img src="https://img.shields.io/badge/Contact-Email-58a6ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/TON_PROFIL">
+    <img src="https://img.shields.io/badge/LinkedIn-Profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
@@ -49,12 +54,15 @@
 ### 🛠️ Stack Technique
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,rust,ts,js,git,github,linux&perline=8" alt="Stack Technique" />
+
+<!-- Remplace ou réorganise les icônes selon les langages de ByteFit (ex: python,rust,cpp,ts,react,electron,go...) -->
+<img src="https://skillicons.dev/icons?i=python,cpp,rust,ts,js,git,github,linux&perline=8" alt="Stack Technique" />
+
 </div>
 
 ---
 
-### 📊 Statistiques GitHub
+### 📊 Activité & Statistiques GitHub
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=EyroxDZN&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=2ea043&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
