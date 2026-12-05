@@ -1,76 +1,122 @@
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<!-- Bannière dynamique avec effet machine à écrire -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=230&section=header&text=EyroxDZN&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=Créateur%20de%20ByteFit&descSize=24&descAlignY=60&animation=fadeIn" alt="Bannière EyroxDZN" width="100%"/>
+
 <a href="https://github.com/EyroxDZN">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=58A6FF¢er=true&vCenter=true&multiline=true&repeat=false&width=700&height=90&lines=Salut%2C+moi+c'est+EyroxDZN+%F0%9F%91%8B;Cr%C3%A9ateur+de+ByteFit+%E2%80%94+Outils+locaux+%26+performants" alt="Bannière de profil" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Compresser+%C3%A0+la+taille+exacte.;100+%25+local.+Z%C3%A9ro+serveur+tiers.;Vos+fichiers+ne+quittent+jamais+votre+machine." alt="Typing SVG" />
 </a>
 
-<p>
-  <strong>Développeur logiciel orienté performance, outils locaux & privacy-first.</strong><br/>
-  Je conçois des logiciels utiles, rapides et sans dépendance inutile au cloud.
-</p>
+<br/>
 
-<!-- Liens rapides minimalistes -->
-<p>
-  <a href="https://github.com/EyroxDZN/ByteFit">
-    <img src="https://img.shields.io/badge/Projet_Phare-ByteFit-2ea043?style=for-the-badge&logo=github" alt="ByteFit" />
-  </a>
-  <a href="mailto:ton.email@exemple.com">
-    <img src="https://img.shields.io/badge/Contact-Email-58a6ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/TON_PROFIL">
-    <img src="https://img.shields.io/badge/LinkedIn-Profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+![Profil vues](https://komarev.com/ghpvc/?username=EyroxDZN&label=Visites&color=2563EB&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/EyroxDZN?label=Followers&style=for-the-badge&logo=github&color=0F172A)
+![Projet](https://img.shields.io/badge/Projet%20phare-ByteFit-06B6D4?style=for-the-badge&logo=files&logoColor=white)
 
 </div>
 
----
+<br/>
 
-### 🚀 Projet Phare : ByteFit
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## 👋 À propos
 
-<table>
-  <tr>
-    <td width="65%">
-      <strong>Compression de fichiers locale avec taille cible exacte en Mo</strong><br/><br/>
-      Fini les outils en ligne lents ou limités par la taille d'upload. <strong>ByteFit</strong> permet de compresser directement sur sa machine en définissant précisément le poids final souhaité (ex. : passer sous la barre des 8 Mo, 25 Mo ou 100 Mo).
-      <ul>
-        <li>⚡ <strong>100 % Local :</strong> Aucun fichier envoyé sur un serveur tiers</li>
-        <li>🎯 <strong>Précision au Mo près :</strong> Ajustement intelligent selon la taille cible</li>
-        <li>🖥️ <strong>Expérience fluide :</strong> Pensé pour un usage rapide au quotidien</li>
-      </ul>
-      <a href="https://github.com/EyroxDZN/ByteFit"><strong>→ Découvrir le dépôt & télécharger ByteFit</strong></a>
-    </td>
-    <td width="35%" align="center">
-      <a href="https://github.com/EyroxDZN/ByteFit">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=EyroxDZN&repo=ByteFit&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=2ea043" alt="ByteFit Repo Card" />
-      </a>
-    </td>
-  </tr>
-</table>
+Je suis **EyroxDZN**, développeur et créateur de **ByteFit**, un outil de compression de fichiers pensé autour d'une idée simple : **vous choisissez la taille, il s'adapte**.
 
----
+> 🎯 Un fichier trop lourd pour Discord, un mail ou un formulaire ? Indiquez la taille cible, ByteFit s'occupe du reste, sans compromis sur votre vie privée.
 
-### 🛠️ Stack Technique
+<br/>
+
+<!-- ═══════════════════════════ FEATURED PROJECT ═══════════════════════════ -->
+## 🚀 Projet phare
 
 <div align="center">
 
-<!-- Remplace ou réorganise les icônes selon les langages de ByteFit (ex: python,rust,cpp,ts,react,electron,go...) -->
-<img src="https://skillicons.dev/icons?i=python,cpp,rust,ts,js,git,github,linux&perline=8" alt="Stack Technique" />
+<a href="https://github.com/EyroxDZN/ByteFit">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=EyroxDZN&repo=ByteFit&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1" alt="Carte du dépôt ByteFit"/>
+</a>
 
 </div>
 
----
+<br/>
 
-### 📊 Activité & Statistiques GitHub
+| | |
+|:--|:--|
+| **⚡ ByteFit** | Compresseur de fichiers **100 % local** avec **taille cible exacte en Mo** |
+| **🎯 Taille cible** | Visez précisément **8 Mo**, **25 Mo**, **100 Mo**… selon la limite à respecter |
+| **🔒 Confidentialité** | Aucun envoi vers un serveur tiers : tout reste sur votre machine |
+| **🧩 Philosophie** | Simple, rapide, sans compte, sans publicité, sans surprise |
+
+<details>
+<summary><b>✨ Pourquoi ByteFit ?</b></summary>
+
+<br/>
+
+| Les compresseurs classiques | ByteFit |
+|:--|:--|
+| Réglages de qualité à l'aveugle | Vous donnez **la taille voulue en Mo** |
+| Plusieurs essais pour tomber sous la limite | Cible atteinte **du premier coup** |
+| Upload vers un service en ligne | Traitement **local**, sans transfert |
+| Données exposées à des tiers | **Vos fichiers restent chez vous** |
+
+</details>
+
+<br/>
+
+<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
+## 🛠️ Stack & outils
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EyroxDZN&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=2ea043&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EyroxDZN&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-0F172A?style=for-the-badge&logo=ffmpeg&logoColor=22C55E)
+![VS Code](https://img.shields.io/badge/VS%20Code-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=2563EB)
+
 </div>
 
----
+<br/>
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## 📊 Statistiques GitHub
 
 <div align="center">
-  <sub>💡 Ouvert aux retours, contributions et nouvelles idées autour de <strong>ByteFit</strong>.</sub>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=EyroxDZN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1&rank_icon=github" alt="Stats GitHub"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EyroxDZN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1" alt="Langages principaux"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=EyroxDZN&theme=tokyonight&hide_border=true&background=0F172A&ring=06B6D4&fire=38BDF8&currStreakLabel=38BDF8" alt="Streak GitHub"/>
+
 </div>
+
+<br/>
+
+<!-- ═══════════════════════════ ACTIVITY ═══════════════════════════ -->
+## 📈 Activité
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=EyroxDZN&bg_color=0F172A&color=38BDF8&line=2563EB&point=FFFFFF&area=true&area_color=2563EB&hide_border=true" alt="Graphique d'activité" width="95%"/>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
+## 🤝 Me retrouver
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-EyroxDZN-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EyroxDZN)
+[![ByteFit](https://img.shields.io/badge/D%C3%A9p%C3%B4t-ByteFit-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EyroxDZN/ByteFit)
+
+<br/><br/>
+
+⭐ *Si ByteFit vous est utile, une étoile sur le dépôt fait toujours plaisir.*
+
+</div>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=120&section=footer" alt="Footer" width="100%"/>
